@@ -29,7 +29,8 @@ assets/style.css        │   assets/editor.js ───────────
 ```
 
 1. **`index.html`** — semantic shell: a `<header class="masthead">` (wordmark +
-   avatar, theme toggle, "Project Index" label and search), an empty
+   avatar, both linking to the GitHub profile, theme toggle, "Project Index"
+   label and search), an empty
    `<nav class="tagbar">` and `<section id="grid">` that JS fills, and a
    footer. It also contains a tiny **inline no-flash theme script** in
    `<head>` that sets `data-theme` on `<html>` before first paint.
@@ -156,6 +157,13 @@ assets/style.css        │   assets/editor.js ───────────
   `digster.github.io/<repo>/` shares the `https://digster.github.io` origin,
   and so its `localStorage`. `digster:catalog-order` keeps this site's key
   from colliding with theirs.
+- **The wordmark is a link, but the heading stays the name.** The `<h1>`
+  wraps its text in `a.wordmark__link` (to `github.com/digster`, new tab, like
+  every other outbound link). The link text is the bare name and the hint
+  lives in `title`, not in `aria-label` or hidden text, because either of those
+  would rename the page's only `<h1>` for screen readers. At rest it inherits
+  the ink with no underline, so the masthead looks unchanged; hover turns it
+  `--accent`, the same cue as the footer link.
 - **`.nojekyll`** is present so GitHub Pages serves files verbatim.
 - **No external requests** except the GitHub avatar image in the masthead. Fonts
   are a system grotesque stack; the favicon is an inline SVG data URI. Keep it

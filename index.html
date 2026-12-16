@@ -37,7 +37,10 @@
     <!-- ===== Masthead : wordmark on the left, meta panel on the right ===== -->
     <header class="masthead">
       <div class="masthead__brand">
-        <h1 class="wordmark">digster</h1>
+        <!-- The wordmark doubles as a link to the GitHub profile. The link
+             text stays the bare name so the page heading still reads
+             "digster"; the title only adds a hover hint for mouse users. -->
+        <h1 class="wordmark"><a class="wordmark__link" href="https://github.com/digster" target="_blank" rel="noopener" title="digster on GitHub">digster</a></h1>
         <p class="wordmark__sub">Cogito, ergo sum</p>
       </div>
 

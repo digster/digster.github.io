@@ -219,3 +219,16 @@ on live sites still listed: SDL3 Recipes 75 → 87 recipes, Professional 3D Game
 Engine 94 → 113 lessons. Nothing removed — all 19 existing URLs still answer
 `200`. Documented the count re-check in the audit section of `ARCHITECTURE.md`
 and added an "Auditing the data" section to `LEARNINGS.md`.
+
+---
+
+**2026-12-16**
+
+> Clicking on the main header should take one to the GitHub account.
+
+Wrapped the `digster` wordmark's text in a link to
+`https://github.com/digster` (new tab, `rel="noopener"`, like the avatar and
+footer links). The `<h1>` still reads just "digster" for screen readers — the
+"digster on GitHub" hint is a `title`, not an `aria-label`. It looks the same
+at rest (ink colour, no underline) and turns the accent red on hover; only the
+word is clickable, not the empty heading width on a phone. Docs updated.

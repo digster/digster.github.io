@@ -114,6 +114,7 @@ python3 -m http.server 8000
 ## Features
 
 - 🗂️ Clean Swiss/editorial design — numbered catalog, hairline rules, one red accent
+- 🔗 The `digster` wordmark (and the avatar) link to the GitHub profile
 - 🌗 Light/dark theme toggle (remembers your choice, respects your OS default)
 - 🔎 Live search + a clickable topic row with live counts, every tag in its own colour
 - ✍️ Arrange the catalog your own way at `?edit` — drag or keyboard, kept in your browser

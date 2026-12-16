@@ -232,3 +232,6 @@ footer links). The `<h1>` still reads just "digster" for screen readers — the
 "digster on GitHub" hint is a `title`, not an `aria-label`. It looks the same
 at rest (ink colour, no underline) and turns the accent red on hover; only the
 word is clickable, not the empty heading width on a phone. Docs updated.
+
+(Follow-up: "Open pull request" — opened a PR from
+`claude/intelligent-heisenberg-evio28` into `main`.)
